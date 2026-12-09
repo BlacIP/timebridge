@@ -1,0 +1,31 @@
+{
+  "name": "timebridge",
+  "private": true,
+  "description": "Time zone converter PWA (Next.js) with a calendar, push reminders and calendar sync",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "next build web && node web/scripts/build-sw.mjs",
+    "start": "node worker/server/node.js",
+    "dev": "node --env-file=.env worker/server/node.js",
+    "dev:web": "next dev web --port 3000",
+    "typecheck": "tsc -p web --noEmit",
+    "test": "node --test worker/test/*.test.js",
+    "vapid": "node worker/scripts/gen-vapid.mjs"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "ical.js": "^2.1.0",
+    "lucide-react": "^1.89.0",
+    "next": "^16.5.1",
+    "pg": "^8.13.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2"
+  }
+}

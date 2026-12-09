@@ -1,3 +1,9 @@
 # Built locally by menubar/native/build.sh
 menubar/native/TimeBridge Bar.app/
 .DS_Store
+node_modules/
+.env
+worker/data/
+web/.next/
+web/out/
+*.tsbuildinfo

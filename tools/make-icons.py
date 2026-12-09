@@ -125,7 +125,7 @@ def write_png(path, size, rows):
 
 
 def main():
-    out = Path(__file__).resolve().parent.parent / 'icons'
+    out = Path(__file__).resolve().parent.parent / 'web' / 'public' / 'icons'
     out.mkdir(exist_ok=True)
     for name, size, full_bleed in (
         ('icon-192.png', 192, False),
